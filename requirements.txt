@@ -1,0 +1,4 @@
+gymnasium[mujoco]==1.4.0
+stable-baselines3==2.9.2
+tensorboard==2.22.0
+rl-zoo3==2.9.2

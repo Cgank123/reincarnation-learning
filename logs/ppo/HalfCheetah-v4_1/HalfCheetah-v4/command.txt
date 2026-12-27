@@ -1,0 +1,1 @@
+C:\Users\cycgank\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\python.exe -m rl_zoo3.train --algo ppo --env HalfCheetah-v4 --n-timesteps 1000000
